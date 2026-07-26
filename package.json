@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/queue-dedupe",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Stable queue idempotency keys and active-deduplication semantics.",
   "keywords": [
     "dedupe",
