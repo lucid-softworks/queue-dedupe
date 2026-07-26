@@ -5,8 +5,9 @@ Stable content-based queue idempotency keys and active-job semantics.
 ```ts
 import { createQueueDeduplicationKey } from "@lucid-softworks/queue-dedupe";
 
+const data = { accountId: 42 };
 const key = createQueueDeduplicationKey("invoice", { accountId: 42 });
-await client.enqueue("invoice", data, { deduplicationKey: key });
+console.log(key, data);
 ```
 
 Object key order does not affect the generated key. Waiting, scheduled, and
